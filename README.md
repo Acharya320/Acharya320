@@ -6,8 +6,8 @@
 
 **Reliable Agentic AI · Multi-Agent Systems · LLMs & RAG · Optimization**
 
-University of Ottawa · SCVIC & NEXTCON Lab  
-MITACS Accelerate Researcher with Nokia Bell Labs
+MITACS Accelerate Researcher with Nokia Bell Labs  
+University of Ottawa · SCVIC & NEXTCON Lab
 
 [LinkedIn](https://www.linkedin.com/in/sudipta-acharya-ml/) · [Publications / ORCID](https://orcid.org/0000-0002-8716-8214)
 
