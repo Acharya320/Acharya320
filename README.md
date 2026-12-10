@@ -2,7 +2,7 @@
 
 # Sudipta Acharya
 
-### Artificial Intelligence Researcher
+### Senior Artificial Intelligence Researcher
 
 **Reliable Agentic AI · Multi-Agent Systems · LLMs & RAG · Optimization**
 
