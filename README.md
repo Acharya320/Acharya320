@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sudipta Acharya
+# Sudipta Acharya (PhD)
 
 ### Senior Artificial Intelligence Researcher
 
